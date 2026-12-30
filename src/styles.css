@@ -15,6 +15,11 @@
   color-scheme: light;
 }
 
+/* The pixel font joins "fi" and "fl" into shapes that read as "A". Every `font:` shorthand turns that back on, hence !important. */
+* {
+  font-variant-ligatures: none !important;
+}
+
 *,
 *::before,
 *::after {

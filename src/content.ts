@@ -51,10 +51,10 @@ export const skills: { name: string; icon: IconType; color: string }[] = [
 
 // The currently.txt window — keep it short and update it whenever things change.
 export const currently = {
-  updated: "Oct 2026",
+  updated: "Dec 2026",
   items: [
     { label: "focus", value: "agentic engineering" },
-    { label: "building", value: "AI agents & full-stack apps" },
+    { label: "building", value: "agent skills & full-stack apps" },
     { label: "stack", value: "TypeScript · Node.js · Python · Terraform" },
     { label: "mentoring", value: "4 engineers in an AI & SWE program" },
     { label: "languages", value: "English · Español" },
@@ -132,7 +132,7 @@ export const projects: Project[] = [
     name: "this-portfolio",
     blurb: "The site you're on. Draggable windows on crumpled graph paper.",
     tech: ["React", "TypeScript", "Motion"],
-    repo: "https://github.com/NoeSanchezz",
+    repo: "https://github.com/NoeSanchezz/NoeSanchezPortofoliio2026",
   },
 ];
 
