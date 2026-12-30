@@ -107,6 +107,12 @@ export const projects: Project[] = [
     live: "https://hangout-sesh-three.vercel.app",
   },
   {
+    name: "nscustomz",
+    blurb: "Paid client work: designed and built the website for a Fort Worth custom car shop. Phone-first, with a swipeable feed of the shop's real builds, 23 services sorted into six groups, and an Instagram message button always in thumb reach.",
+    tech: ["React", "TypeScript", "Tailwind CSS", "Vite"],
+    live: "https://nscustomzfw.vercel.app",
+  },
+  {
     name: "forecast-tx",
     blurb: "Predicts the frequency and severity of hail, wind and rain across Texas 5–10 years out from historical NOAA data. Linear Regression + LSTM models at 80% accuracy. Built for State Farm.",
     tech: ["Python", "LSTM", "GCP", "Firebase", "PostgreSQL"],
