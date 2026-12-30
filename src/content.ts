@@ -100,6 +100,13 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    name: "hangout-sesh",
+    blurb: "Finds when friends on different schedules are all free, then helps them make the plan. No accounts: one link gets everyone into a live shared group, and the server keeps the reason you're busy private.",
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase"],
+    repo: "https://github.com/NoeSanchezz/hangout-sesh",
+    live: "https://hangout-sesh-three.vercel.app",
+  },
+  {
     name: "forecast-tx",
     blurb: "Predicts the frequency and severity of hail, wind and rain across Texas 5–10 years out from historical NOAA data. Linear Regression + LSTM models at 80% accuracy. Built for State Farm.",
     tech: ["Python", "LSTM", "GCP", "Firebase", "PostgreSQL"],
