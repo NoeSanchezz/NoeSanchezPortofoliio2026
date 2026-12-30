@@ -7,6 +7,7 @@ import { useActiveSection, useClock } from "../hooks";
 const tabs = [
   { id: "about", label: "about.me" },
   { id: "work", label: "work" },
+  { id: "skills", label: "skills" },
   { id: "experience", label: "experience" },
   { id: "contact", label: "contact" },
 ];

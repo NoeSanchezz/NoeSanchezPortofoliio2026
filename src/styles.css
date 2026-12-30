@@ -817,6 +817,135 @@ a {
   padding: 5px 14px;
 }
 
+/* ---------- Agent skills ---------- */
+.work:has(+ .agent-skills) {
+  padding-bottom: 60px;
+}
+.agent-skills {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 24px 140px;
+}
+.skills-desk {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  align-items: start;
+  gap: 36px 40px;
+}
+.chat-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.chat-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.chat-picks button {
+  min-height: 36px;
+  padding: 4px 12px;
+  border: 0;
+  font-size: 0.95rem;
+}
+.chat-picks .is-active {
+  background: #d8d8d8;
+}
+.skill-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 4px 12px;
+  font: 700 1.05rem var(--pixel);
+  color: var(--ink);
+  background: #ffe94d;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 2px 3px 0 var(--ink);
+  cursor: pointer;
+}
+.skill-switch b {
+  width: 2.2em;
+  text-align: left;
+}
+.track {
+  width: 44px;
+  height: 22px;
+  padding: 2px;
+  background: #8a8a84;
+  border: 2px solid var(--ink);
+  border-radius: 999px;
+}
+.track i {
+  display: block;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border-radius: 50%;
+  transition: transform 0.2s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+[aria-checked="true"] .track {
+  background: var(--purple);
+}
+[aria-checked="true"] .track i {
+  transform: translateX(22px);
+}
+.chat-log {
+  min-height: 320px;
+  margin-bottom: 14px;
+  padding: 14px 16px;
+  background: #fff;
+  line-height: 1.5;
+}
+.chat-log p {
+  margin: 0 0 10px;
+  overflow-wrap: anywhere;
+}
+.from-you {
+  color: #c21a00;
+}
+.from-ai {
+  color: var(--navy);
+}
+.chat-answer small {
+  color: #666;
+}
+.buddy-group {
+  margin: 0 0 8px;
+}
+.buddies {
+  min-height: 150px;
+  margin: 0;
+  padding: 4px;
+  list-style: none;
+  background: #fff;
+}
+.buddies button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 44px;
+  padding: 6px 10px;
+  border: 0;
+  font: 1.05rem var(--pixel);
+  color: var(--ink);
+  text-align: left;
+  background: none;
+  cursor: pointer;
+}
+.buddies button:hover {
+  background: #e4e4f4;
+}
+.buddies [aria-pressed="true"] {
+  color: #fff;
+  background: var(--navy);
+}
+
 /* ---------- Experience + contact (black paper) ---------- */
 .outro {
   position: relative;
@@ -971,7 +1100,15 @@ a {
     right: auto;
     width: 100%;
   }
+  .skills-desk {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .buddies {
+    min-height: 0;
+  }
   .work,
+  .agent-skills,
   .experience,
   .contact {
     padding-left: 16px;
@@ -1025,8 +1162,12 @@ a {
 
 /* Dragging is off on touch screens, so don't advertise it. */
 @media (pointer: coarse) {
-  .hint {
+  /* Windows can't be dragged on touch, so the tip goes but its space stays. */
+  .work .hint {
     display: none;
+  }
+  .work .project-grid {
+    margin-top: 36px;
   }
 }
 
